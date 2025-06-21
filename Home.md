@@ -1,4 +1,4 @@
-# 📄 Formato dei file `.asm` – Standard RoccaMint
+# 📄 Formato dei file `.asm` – Standard che utilizzo
 
 Ogni esercitazione in Assembly RISC-V segue una struttura precisa, progettata per massimizzare la chiarezza, la leggibilità e la modularità. Questa convenzione è nata e validata all’interno del progetto RoccaMint e rispetta lo stile richiesto nei laboratori universitari di Architettura dei Calcolatori (ADC).
 
