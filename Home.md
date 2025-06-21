@@ -9,7 +9,7 @@ Ogni esercitazione in Assembly RISC-V segue una struttura precisa, progettata pe
 All’inizio di ogni file `.asm`, si utilizza un blocco di commenti strutturato come segue:
 
 ```assembly
-# Title:        Descrizione sintetica del programma
+# Title:        Cosa si sta' facendo
 # Filename:     Nome del file .asm
 # Author:       Nome e (facoltativo) numero di matricola
 # Date:         Data dell’esercitazione o della consegna
