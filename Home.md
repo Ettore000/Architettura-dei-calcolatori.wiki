@@ -11,9 +11,8 @@ All’inizio di ogni file `.asm`, si utilizza un blocco di commenti strutturato 
 ```assembly
 # Title:        Cosa si sta' facendo
 # Filename:     Nome del file .asm
-# Author:       Nome e (facoltativo) numero di matricola
-# Date:         Data dell’esercitazione o della consegna
-# Description:  Spiegazione estesa di cosa fa il programma
+# Author:       Nome, cognome e numero di matricola   Date:         Data dell’esercitazione o della consegna
+# Description:  Spiegazione sintetica di cosa fa il programma
 # Input:        Cosa l’utente deve fornire (tastiera, ecc.)
 # Output:       Cosa viene stampato o restituito
 ```
