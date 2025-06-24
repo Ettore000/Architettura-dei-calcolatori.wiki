@@ -1,10 +1,10 @@
-# 📄 Formato dei file `.asm` – Standard che utilizzo
+# Formato dei file `.asm` – Standard che utilizzo
 
 Ogni esercitazione in Assembly RISC-V segue una struttura precisa, progettata per massimizzare la chiarezza, la leggibilità e la modularità. Questa convenzione è nata e validata all’interno del progetto e rispetta lo stile richiesto nei laboratori universitari di Architettura dei Calcolatori (ADC).
 
 ---
 
-## 🔖 Intestazione file (header)
+## Intestazione file (header)
 
 All’inizio di ogni file `.asm`, si utilizza un blocco di commenti strutturato come segue:
 
@@ -21,7 +21,7 @@ All’inizio di ogni file `.asm`, si utilizza un blocco di commenti strutturato 
 
 ---
 
-## 📦 Segmenti principali del codice
+## Segmenti principali del codice
 
 ### `############ Data segment ############`
 
@@ -50,7 +50,7 @@ Ogni blocco funzionale ha il proprio header, es:
 
 ---
 
-## ✅ Convenzioni e buone pratiche
+## Convenzioni e buone pratiche
 
 * Niente magic numbers: usare `.word` per definire costanti.
 * Ogni accesso a memoria va fatto con calcolo dell’indirizzo via `slli` e `add`.
@@ -60,7 +60,7 @@ Ogni blocco funzionale ha il proprio header, es:
 
 ---
 
-## 🧪 Esempio di output atteso (standard)
+## Esempio di output atteso (standard)
 
 ```
 Inserisci un numero per arr[0]: 3
@@ -74,7 +74,7 @@ La somma è: 42
 
 ---
 
-## 🧠 Note finali
+## Note finali
 
 > Questo formato è stato pensato per essere robusto, leggibile e adatto sia all’esame con il prof. Villano, sia a uno sviluppo strutturato in ambiente didattico o simulativo.
 > Può essere usato anche per versioning, condivisione online e verifica tramite GitHub Actions o validatori personalizzati.
